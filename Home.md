@@ -1,5 +1,5 @@
-![[https://drive.google.com/file/d/1D2UYLa01dhi20THqr8Mabtw_j-SKVsml/view]]
-![th](https://github.com/user-attachments/assets/e4dbe69d-83e9-494f-81e4-9f363421e092)
+
+![Web ui](https://drive.google.com/file/d/1D2UYLa01dhi20THqr8Mabtw_j-SKVsml/view)
 
 ### **Module-by-Module Functional Explanation**  
 Here’s a breakdown of each module’s role and functionality within the **Linux Pilot** project:
